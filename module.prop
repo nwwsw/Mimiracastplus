@@ -1,0 +1,7 @@
+id=mimiracastplus
+name=Mimiracastplus
+version=v1.0.0
+versionCode=100
+author=nwwsw
+description=Systemless Qualcomm Miracast R2 and 60 FPS compatibility module for Xiaomi Mi 11 Pro (mars).
+updateJson=https://raw.githubusercontent.com/nwwsw/Mimiracastplus/main/update.json
