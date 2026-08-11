@@ -62,9 +62,6 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\package.ps1
 
 产物生成到 `dist/Mimiracastplus-v1.0.0.zip`。打包器会检查版本字段、文件结构、UTF-8/LF shell 脚本和 ZIP 根目录。
 
-## 技术文章
-
-- [从“只能 4K30”到真正的 2K60：小米 11 Pro Miracast R2 调试实录](TECHNICAL_BLOG.md)
 
 ## 许可证
 
